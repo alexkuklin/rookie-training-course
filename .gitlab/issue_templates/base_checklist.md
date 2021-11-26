@@ -1,0 +1,11 @@
+- [ ] install authenticator
+- [ ] add OTP auth to gitlab
+- [ ] create ssh key pair
+- [ ] load it into ssh-agent
+- [ ] upload key to gitlab
+- [ ] clone terraform repo https://git.kuklin.eu/quanterall-internship/terraform
+- [ ] create branch in https://git.kuklin.eu/quanterall-internship/terraform with key update
+- [ ] push and create merge request
+- [ ] communicate MR completion (comments to MR)
+- [ ] wait for infrastructure to me recreated my teacher
+- [ ] access server created with new key
