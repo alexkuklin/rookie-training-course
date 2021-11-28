@@ -1,4 +1,4 @@
-The idea of this course is to give one software developer required knowledge so he may join some team with typical development workflow.
+The idea of this course is to give one software developer required knowledge so one may join some team with typical development workflow.
 
 Areas of knowledge
 
