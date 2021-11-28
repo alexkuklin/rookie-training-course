@@ -1,0 +1,1 @@
+- defining infrastructure objects like servers, accounts, dns records, different managed resources
