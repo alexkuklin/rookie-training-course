@@ -2,7 +2,7 @@ The idea of this course is to give one software developer required knowledge so 
 
 Areas of knowledge
 
-- [OTP authentication](OTP authentication)
+- [OTP authentication](OTP authentication.md)
 - [SSH pubkey authentication](SSH pubkey authentication)
 - [GitLab/GitHub/Bitbucket auth](GitLab GitHub Bitbucket auth): OTP, ssh key, token
 - [git concepts](git concepts)
