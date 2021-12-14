@@ -2,18 +2,18 @@ The idea of this course is to give one software developer required knowledge so 
 
 Areas of knowledge
 
-- [OTP authentication](OTP-authentication.md)
-- [SSH pubkey authentication](SSH pubkey authentication)
-- [GitLab/GitHub/Bitbucket auth](GitLab GitHub Bitbucket auth): OTP, ssh key, token
-- [git concepts](git concepts)
-- [workflow](workflow): using GitLab (or whatever) to manage work and communicate
-- [Chat communication](Chat communication)
-- [infrastructure as code concept](infrastructure as code concept)
+1. [OTP authentication](OTP-authentication.md)
+2. [SSH pubkey authentication](SSH pubkey authentication)
+3. [GitLab/GitHub/Bitbucket auth](GitLab GitHub Bitbucket auth): OTP, ssh key, token
+4. [git concepts](git concepts)
+5. [workflow](workflow): using GitLab (or whatever) to manage work and communicate
+6. [Chat communication](Chat communication)
+7. [infrastructure as code concept](infrastructure as code concept)
   - [terraform basics](terraform basics)
   - [ansible basics](ansible basics)
-- Containers concepts
+8. Containers concepts
   - [docker basics](docker basics)
   - [orchestration basics](orchestration basics)
-- [CI/CD concepts](CI/CD concepts)
-- [local machine](local machine): managing state and software
-- [VPN](VPN): Accessing corporate network
+9. [CI/CD concepts](CI/CD concepts)
+10. [local machine](local machine): managing state and software
+11. [VPN](VPN): Accessing corporate network
